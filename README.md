@@ -1,56 +1,17 @@
-Investigación Git - Semana 13 - Cambio en segunda rama
-Investigación Git - Semana 13 - Cambio en rama principal
+Objetivo del proyecto
 
-Descripción
+Este proyecto tiene como objetivo demostrar el uso de Git y GitHub para organizar el desarrollo de un proyecto de ingeniería mediante el control de versiones y el trabajo colaborativo.
 
-Repositorio académico de la Actividad N.º 1 de la Semana 13 del curso Herramientas Tecnológicas para Ingeniería.
+Herramientas utilizadas
 
-Este proyecto contiene ejemplos sobre Git, GitHub, flujos de trabajo colaborativos y automatización mediante GitHub Actions.
+Git: control de versiones.
 
-Objetivos
+GitHub: alojamiento del repositorio y colaboración.
 
-Comprender Git Flow, GitHub Flow y Trunk-Based Development.
+GitHub Actions: ejecución automática de pruebas.
 
-Demostrar el uso de ramas y commits.
+Python: desarrollo del ejemplo funcional.
 
-Implementar una automatización básica con GitHub Actions.
+Colaboración
 
-Aplicar medidas de seguridad para proteger credenciales.
-
-Contenido
-
-Comparación de flujos de trabajo Git.
-
-Ejemplo funcional en Python.
-
-Automatización con GitHub Actions.
-
-Pruebas del proyecto.
-
-Tecnologías utilizadas
-
-Git
-
-GitHub
-
-GitHub Actions
-
-Python
-
-Integrantes
-
-Integrante 1: Por completar.
-
-Integrante 2: Por completar.
-
-Integrante 3: Por completar.
-
-Integrante 4: Por completar.
-
-Institución
-
-Universidad Nacional de Huancavelica.
-
-Curso
-
-Herramientas Tecnológicas para Ingeniería
+El proyecto utiliza ramas para organizar los cambios y Pull Requests para revisar las modificaciones antes de integrarlas en la rama principal.
